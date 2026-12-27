@@ -1,0 +1,415 @@
+
+/* about page */
+.about-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* common container */
+.about-page .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* about hero section */
+.about-section {
+  padding: 100px 0;
+  background-color: var(--primary-bg);
+}
+
+.about-hero-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.about-hero-image {
+  width: 100%;
+  max-width: 540px;
+  justify-self: end;
+}
+
+.about-section .section-label {
+  color: var(--primary-yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.about-section .main-title {
+  max-width: 850px;
+  color: var(--text-white);
+  font-size: 52px;
+  line-height: 1.2;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.about-section .main-title span {
+  display: block;
+  color: var(--primary-yellow);
+}
+
+.about-section .description {
+  max-width: 700px;
+  color: var(--text-grey);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* company introduction */
+section.about-intro {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: start;
+  gap: 60px;
+padding: 100px 11%;
+  background-color: var(--secondary-bg);
+}
+
+section.about-intro > .container {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  
+}
+
+.about-intro .section-label {
+  color: var(--accent-on-light);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.about-intro .intro-title {
+  color: var(--text-dark);
+  font-size: 42px;
+  line-height: 1.25;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.about-intro .description {
+  color: var(--text-dark);
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 5px;
+}
+
+/* vision and mission section */
+.about-vision {
+  padding: 90px 0;
+  background-color: var(--primary-bg);
+}
+
+.about-vision .section-header {
+  margin-bottom: 40px;
+}
+
+.section-label {
+  color: var(--primary-yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.vision-title {
+  color: var(--text-white);
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.vision-mission {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.purpose-card {
+  padding: 40px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.purpose-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary-yellow);
+}
+
+.purpose1,
+.purpose2 {
+  color: var(--primary-yellow);
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.purpose-card h3 {
+  color: var(--text-white);
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.purpose-card p {
+  color: var(--text-grey);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* scope and infrastructure sections */
+.about-details-section {
+  padding: 90px 0;
+}
+
+.about-scope {
+  background-color: var(--primary-bg);
+}
+
+.about-infrastructure {
+  background-color: var(--secondary-bg);
+}
+
+.about-infrastructure .section-label {
+  color: var(--accent-on-light);
+}
+
+.about-infrastructure .section-title {
+  color: var(--text-dark);
+}
+
+.about-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-detail-card {
+  min-height: 125px;
+  padding: 24px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--medium-radius);
+}
+
+.about-detail-card span {
+  color: var(--primary-yellow);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.about-detail-card h3 {
+  margin-top: 12px;
+  color: var(--text-white);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.about-infrastructure .about-detail-card {
+  background-color: var(--text-white);
+  border-color: var(--light-border-color);
+}
+
+.about-infrastructure .about-detail-card span {
+  color: var(--accent-on-light);
+}
+
+.about-infrastructure .about-detail-card h3 {
+  color: var(--text-dark);
+}
+
+/* core values section */
+.values-section {
+    padding: 90px 0;
+    background-color: var(--secondary-bg);
+}
+
+.values-section .section-label {
+  color: var(--accent-on-light);
+}
+
+.values-section .section-title,
+.values-section .section-header .description {
+  color: var(--text-dark);
+}
+
+.section-header {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  color: var(--text-white);
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.section-header .description {
+  max-width: 700px;
+  color: var(--text-dark ) !important;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.value-card {
+  padding: 30px 25px;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.value-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--primary-yellow);
+}
+
+.value-card h3 {
+  color: var(--text-white);
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.value-card p {
+  color: var(--text-grey);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+
+/* mobile responsive design only */
+@media (max-width: 768px) {
+  .about-page .container {
+    width: 90%;
+  }
+
+  /* about hero */
+  .about-section {
+    padding: 65px 0;
+  }
+
+  .about-hero-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .about-hero-image {
+    max-width: 420px;
+    justify-self: center;
+  }
+
+  .about-section .main-title {
+    font-size: 36px;
+  }
+
+  .about-section .description {
+    font-size: 15px;
+  }
+
+  /* company introduction */
+  section.about-intro {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding: 65px 5%;
+  }
+
+  section.about-intro > .container {
+    width: 100%;
+  }
+
+  .about-intro .intro-title {
+    font-size: 32px;
+  }
+
+  .about-intro .description {
+    font-size: 15px;
+  }
+
+  /* vision and mission */
+  .about-vision {
+    padding: 65px 0;
+  }
+
+  .vision-title,
+  .section-title {
+    font-size: 30px;
+  }
+
+  .vision-mission {
+    grid-template-columns: 1fr;
+  }
+
+  .purpose-card {
+    padding: 28px;
+  }
+
+  .about-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* core values */
+  .about-page > section:not(.about-section):not(.about-intro):not(.about-vision):not(.about-contact) {
+    padding: 65px 0;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .value-card {
+    padding: 25px;
+  }
+
+  /* contact section */
+  .about-contact {
+    padding: 65px 20px;
+  }
+
+  .about-contact h2 {
+    font-size: 30px;
+  }
+
+  .about-contact p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-section .main-title {
+    font-size: 30px;
+  }
+
+  .about-intro .intro-title {
+    font-size: 28px;
+  }
+
+  .vision-title,
+  .section-title {
+    font-size: 27px;
+  }
+
+  .purpose-card {
+    padding: 23px;
+  }
+
+  .about-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-contact h2 {
+    font-size: 27px;
+  }
+}

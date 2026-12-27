@@ -1,0 +1,121 @@
+
+/* Main header */
+
+.header {
+  width: 100%;
+
+  background-color: var(--primary-bg);
+
+  border-bottom: 1px solid var(--border-color);
+
+  position: sticky;
+  top: 0;
+
+  z-index: 100;
+}
+
+
+/* Header inner container */
+
+.header-container {
+  min-height: 85px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 25px;
+}
+
+
+/* Company logo */
+
+.logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  flex-shrink: 0;
+}
+
+
+/* Logo icon */
+
+.logo-icon {
+  width: 40px;
+
+  height: 40px;
+
+  background-color: var(--primary-yellow);
+  color: var(--primary-bg);
+
+  border-radius: 8px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+
+.logo-icon span {
+  color: white;
+
+  font-size: 24px;
+
+  font-weight: bold;
+}
+
+
+/* Logo text */
+
+.logo-text h2 {
+  font-size: 19px;
+
+  letter-spacing: 1px;
+}
+
+
+.logo-text p {
+  font-size: 10px;
+
+  letter-spacing: 2px;
+}
+
+
+/* Contact button */
+
+.header-btn {
+  flex-shrink: 0;
+}
+
+
+/* Mobile header */
+
+@media (max-width: 768px) {
+
+  .header-container {
+    min-height: 72px;
+
+    gap: 10px;
+  }
+
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .logo-text h2 {
+    font-size: 16px;
+  }
+
+  .header-btn {
+    display: none;
+  }
+
+}

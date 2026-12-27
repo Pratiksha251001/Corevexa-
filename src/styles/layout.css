@@ -1,0 +1,72 @@
+
+/* Main website container */
+
+.container {
+  width: 90%;
+
+  max-width: var(--container-width);
+
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* Common website sections */
+
+.section {
+  padding-top: var(--section-spacing);
+
+  padding-bottom: var(--section-spacing);
+}
+
+
+/* Section heading area */
+
+.section-header {
+  max-width: 700px;
+
+  margin-bottom: 40px;
+}
+
+
+/* Flex layout */
+
+.flex {
+  display: flex;
+
+  align-items: center;
+}
+
+
+/* Flex between */
+
+.flex-between {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+
+/* Grid layout */
+
+.grid {
+  display: grid;
+
+  gap: 24px;
+}
+
+
+/* Three-column grid */
+
+.grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+
+/* Two-column grid */
+
+.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}

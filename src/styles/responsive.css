@@ -1,0 +1,32 @@
+/* Mobile screens */
+
+@media (max-width: 768px) {
+
+  .main-title {
+    font-size: 34px;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .section {
+    padding-top: 55px;
+    padding-bottom: 55px;
+  }
+
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .flex-between {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+
+}
+

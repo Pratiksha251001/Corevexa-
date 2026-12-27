@@ -1,0 +1,445 @@
+.home-page {
+  overflow: hidden;
+}
+
+.hero-section {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 100px 0;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.hero-label,
+.section-label {
+  color: var(--primary-yellow);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.hero-content h1 {
+  color: var(--text-white);
+  font-size: clamp(32px, 4.5vw, 56px);
+  line-height: 1.15;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: var(--primary-yellow);
+}
+
+.hero-description {
+  max-width: 700px;
+  color: var(--text-grey);
+  font-size: 18px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.home-page .section {
+  padding-top: var(--section-spacing);
+  padding-bottom: var(--section-spacing);
+}
+
+.intro-section,
+.assessment-section,
+.research-dravox-section,
+.work-section {
+  background-color: var(--secondary-bg);
+}
+
+.intro-section .section-title,
+.assessment-section .section-title,
+.work-section .section-title,
+.home-cta-content h2 {
+  color: var(--text-dark);
+}
+
+.intro-section .section-label,
+.assessment-section .section-label,
+.work-section .section-label,
+.home-cta-content .section-label,
+.intro-section .section-title span {
+  color: var(--accent-on-light);
+}
+
+.intro-section .description,
+.assessment-section .description,
+.work-section .description,
+.home-cta-content p:not(.section-label) {
+  color: var(--text-dark);
+}
+
+.intro-content,
+.expertise-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.section-header {
+  max-width: 720px;
+  margin-bottom: 40px;
+}
+
+.section-title {
+  color: var(--text-white);
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+.section-title span {
+  display: block;
+  color: var(--primary-yellow);
+}
+
+.description,
+.home-card p {
+  color: var(--text-grey);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.intro-content .description + .description {
+  margin-top: 16px;
+}
+
+.text-link,
+.card-link {
+  display: inline-block;
+  color: var(--primary-yellow);
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.text-link {
+  margin-top: 18px;
+}
+
+.text-link:hover,
+.card-link:hover {
+  color: var(--text-white);
+}
+
+.intro-section .text-link:hover {
+  color: var(--accent-on-light);
+}
+
+.capability-section,
+.expertise-section,
+.approach-section,
+.ecosystem-section {
+  background-color: var(--primary-bg);
+}
+
+.home-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.home-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 100%;
+  padding: 28px;
+  background-color: var(--primary-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--medium-radius);
+  text-decoration: none;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.home-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary-yellow);
+}
+
+.home-card h3 {
+  color: var(--text-white);
+  font-size: 19px;
+  line-height: 1.4;
+  margin: 12px 0;
+}
+
+.home-card p {
+  margin-bottom: 18px;
+}
+
+.home-card .card-link {
+  margin-top: auto;
+}
+
+.card-number {
+  color: var(--primary-yellow);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.services-section {
+  background-color: var(--primary-bg);
+}
+
+.services-section .section-header .description {
+  color: var(--text-white) !important;
+}
+
+.service-card {
+  background-color: var(--secondary-bg);
+  border-color: var(--light-border-color);
+}
+
+.service-card h3 {
+  font-size: 20px;
+  color: var(--text-dark);
+}
+
+.service-card p {
+  color: var(--text-dark);
+  margin-bottom: 22px;
+}
+
+.service-card .card-link {
+  color: var(--accent-on-light);
+}
+
+.service-card .card-link:hover {
+  color: var(--text-dark);
+}
+
+.service-card .card-number {
+  color: var(--accent-on-light);
+}
+
+.assessment-card {
+  min-height: 145px;
+  justify-content: space-between;
+  background-color: var(--primary-bg);
+}
+
+.assessment-card h3 {
+  margin-top: 0;
+}
+
+.section-button {
+  margin-top: 30px;
+}
+
+.assessment-section .section-button {
+  color: var(--text-dark);
+  border-color: var(--text-dark);
+}
+
+.assessment-section .section-button:hover {
+  color: var(--accent-on-light);
+  border-color: var(--accent-on-light);
+}
+
+.expertise-content {
+  align-items: start;
+}
+
+.expertise-content .section-title {
+  max-width: 560px;
+}
+
+.expertise-content .description {
+  max-width: 600px;
+}
+
+.expertise-list {
+  display: grid;
+  gap: 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.expertise-list li {
+  padding: 18px 20px;
+  color: var(--text-dark);
+  background-color: var(--secondary-bg);
+  border: 1px solid var(--light-border-color);
+  border-radius: var(--small-radius);
+}
+
+.research-dravox-section {
+  background-color: var(--secondary-bg);
+}
+
+.research-dravox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.research-panel,
+.dravox-panel {
+  background-color: var(--primary-bg);
+}
+
+.research-panel .section-title,
+.dravox-panel .section-title {
+  font-size: clamp(28px, 3vw, 36px);
+}
+
+.research-panel .description,
+.dravox-panel .description {
+  margin-bottom: 28px;
+}
+
+.research-panel .btn,
+.dravox-panel .btn {
+  margin-top: auto;
+}
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 0;
+  list-style: none;
+}
+
+.approach-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  background-color: var(--secondary-bg);
+  border: 1px solid var(--light-border-color);
+  border-radius: var(--medium-radius);
+}
+
+.approach-card p {
+  color: var(--text-dark);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.approach-card .card-number {
+  color: var(--accent-on-light);
+}
+
+.ecosystem-grid,
+.work-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.work-links .home-card {
+  background-color: var(--primary-bg);
+}
+
+.home-cta-section {
+  padding: 85px 0;
+  background-color: var(--secondary-bg);
+  text-align: center;
+}
+
+.home-cta-content {
+  max-width: 750px;
+}
+
+.home-cta-content h2 {
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.25;
+  margin-bottom: 18px;
+}
+
+.home-cta-content p:not(.section-label) {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.home-page a:focus-visible {
+  outline: 2px solid var(--primary-yellow);
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .home-card-grid,
+  .approach-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .intro-content,
+  .expertise-content {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: auto;
+    padding: 85px 0;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .intro-content,
+  .expertise-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .research-dravox-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page .section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .home-cta-section {
+    padding: 65px 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .home-card-grid,
+  .approach-grid,
+  .ecosystem-grid,
+  .work-links {
+    grid-template-columns: 1fr;
+  }
+
+  .home-card {
+    padding: 24px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-buttons .btn {
+    text-align: center;
+  }
+}

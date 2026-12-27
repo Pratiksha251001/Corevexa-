@@ -1,0 +1,43 @@
+
+/* Main page heading */
+
+.main-title {
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+
+/* Section heading */
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+
+/* Small heading */
+
+.sub-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+
+/* paragraph */
+
+.description {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-grey);
+}
+
+
+/* Small text */
+
+.small-text {
+  font-size: 14px;
+  color: var(--text-grey);
+}

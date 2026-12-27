@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" fill="none">
+  <defs>
+    <linearGradient id="mobilePanel" x1="100" y1="45" x2="600" y2="550" gradientUnits="userSpaceOnUse"><stop stop-color="#183753"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient>
+    <linearGradient id="mobileGold" x1="275" y1="170" x2="430" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D98A"/><stop offset="1" stop-color="#C88A04"/></linearGradient>
+    <filter id="mobileShadow" x="20" y="10" width="660" height="590" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#020914" flood-opacity=".4"/></filter>
+  </defs>
+  <g filter="url(#mobileShadow)">
+    <rect x="70" y="42" width="560" height="516" rx="26" fill="url(#mobilePanel)" stroke="#DCA526" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M96 43h508a26 26 0 0 1 26 26v56H70V69a26 26 0 0 1 26-26z" fill="#142941"/>
+  </g>
+  <text x="350" y="90" text-anchor="middle" fill="#F7D98A" font-family="Poppins,Arial,sans-serif" font-size="17" font-weight="800" letter-spacing="1.4">MOBILE APPLICATION SECURITY</text>
+  <rect x="235" y="132" width="230" height="394" rx="38" fill="#0B1725" stroke="url(#mobileGold)" stroke-width="4"/>
+  <rect x="253" y="170" width="194" height="316" rx="24" fill="#10243A" stroke="#DCA526" stroke-opacity=".45"/>
+  <rect x="318" y="147" width="64" height="7" rx="3.5" fill="#53677B"/>
+  <circle cx="350" cy="224" r="39" fill="#C88A04" fill-opacity=".15" stroke="#F3C95A" stroke-width="2.5"/>
+  <path d="M350 198l23 9v18c0 16-9 29-23 36-14-7-23-20-23-36v-18l23-9z" fill="#C88A04" fill-opacity=".15" stroke="#F7D98A" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="m340 226 7 7 14-16" stroke="#F7D98A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="350" y="292" text-anchor="middle" fill="#fff" font-family="Poppins,Arial,sans-serif" font-size="17" font-weight="800">Application Security</text>
+  <g fill="#142941" stroke="#C88A04" stroke-opacity=".8" stroke-width="1.5">
+    <rect x="270" y="314" width="160" height="46" rx="10"/><rect x="270" y="370" width="160" height="46" rx="10"/><rect x="270" y="426" width="160" height="46" rx="10"/>
+  </g>
+  <g stroke="#F3C95A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M286 329v14M281 334h10M300 329l-7 14M314 332a6 6 0 1 0 0 9"/>
+    <ellipse cx="292" cy="385" rx="8" ry="4"/><path d="M284 385v10c0 5 16 5 16 0v-10M284 390c0 5 16 5 16 0"/>
+    <path d="M284 441h16v14h-16zM288 437h8"/>
+  </g>
+  <g fill="#DCE5EE" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="600">
+    <text x="322" y="343">Authentication</text><text x="322" y="399">Data Protection</text><text x="322" y="455">API Security</text>
+  </g>
+</svg>

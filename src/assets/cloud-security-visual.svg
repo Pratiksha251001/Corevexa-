@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" fill="none">
+  <defs>
+    <linearGradient id="cloudPanel" x1="140" y1="100" x2="560" y2="510" gradientUnits="userSpaceOnUse"><stop stop-color="#183753"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient>
+    <linearGradient id="cloudGold" x1="280" y1="220" x2="410" y2="370" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D98A"/><stop offset="1" stop-color="#C88A04"/></linearGradient>
+    <filter id="cloudShadow" x="0" y="0" width="700" height="600" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#020914" flood-opacity=".35"/></filter>
+  </defs>
+  <circle cx="350" cy="300" r="230" fill="url(#cloudPanel)" stroke="#DCA526" stroke-opacity=".3" stroke-width="2"/>
+  <circle cx="350" cy="300" r="190" stroke="#DCA526" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="4 10"/>
+  <circle cx="350" cy="300" r="150" fill="#10243A" stroke="#DCA526" stroke-opacity=".4" stroke-width="2"/>
+  <path d="M296 307h-17c-34 0-34-51 2-51 7-39 69-43 81-10 43-6 56 61 16 61h-82z" fill="#C88A04" fill-opacity=".16" stroke="url(#cloudGold)" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="321" y="292" width="58" height="52" rx="9" fill="#142941" stroke="#F7D98A" stroke-width="3"/>
+  <path d="M333 292v-10c0-22 34-22 34 0v10M350 313v12" stroke="#F7D98A" stroke-width="4" stroke-linecap="round"/>
+  <text x="350" y="382" text-anchor="middle" fill="#fff" font-family="Poppins,Arial,sans-serif" font-size="23" font-weight="800">Cloud Security</text>
+  <g filter="url(#cloudShadow)" fill="#142941" stroke="#DCA526" stroke-opacity=".8" stroke-width="2">
+    <rect x="30" y="270" width="194" height="60" rx="13"/><rect x="476" y="270" width="194" height="60" rx="13"/>
+    <rect x="253" y="70" width="194" height="60" rx="13"/><rect x="253" y="470" width="194" height="60" rx="13"/>
+  </g>
+  <g stroke="#F3C95A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 287h17v17H54zM58 287v-5a4 4 0 0 1 9 0v5M62 294v4"/>
+    <path d="M500 285h19v18h-19zM504 290h11M504 295h11M504 300h7"/>
+    <circle cx="280" cy="100" r="10"/><path d="M280 85v-5M280 120v-5M265 100h-5M300 100h-5"/>
+    <path d="M280 487v19M275 501h10M275 506h10M298 490v16M294 506h8"/>
+  </g>
+  <g fill="#F7D98A" font-family="Poppins,Arial,sans-serif" font-size="15" font-weight="700">
+    <text x="82" y="306">Access Control</text><text x="530" y="306">Data Protection</text>
+    <text x="308" y="105">Network Security</text><text x="320" y="508">Monitoring</text>
+  </g>
+</svg>

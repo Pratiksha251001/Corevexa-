@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" fill="none">
+  <defs>
+    <linearGradient id="panel" x1="130" y1="110" x2="570" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#183753"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient>
+    <linearGradient id="gold" x1="280" y1="220" x2="410" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D98A"/><stop offset="1" stop-color="#C88A04"/></linearGradient>
+    <filter id="shadow" x="0" y="0" width="700" height="600" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020914" flood-opacity=".35"/></filter>
+  </defs>
+  <circle cx="350" cy="300" r="220" stroke="#DCA526" stroke-opacity=".14" stroke-width="1.5"/>
+  <circle cx="350" cy="300" r="188" stroke="#DCA526" stroke-opacity=".22" stroke-width="1.5" stroke-dasharray="3 10"/>
+  <circle cx="350" cy="300" r="154" fill="url(#panel)" stroke="#DCA526" stroke-opacity=".55" stroke-width="2"/>
+  <circle cx="350" cy="300" r="117" fill="#10243A" stroke="#F7D98A" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M310 326v-55h80v55M324 271v-24h52v24M324 296h52M327 326v-28h18v28M355 326v-28h18v28" stroke="url(#gold)" stroke-width="8" stroke-linejoin="round"/>
+  <text x="350" y="361" text-anchor="middle" fill="#fff" font-family="Poppins,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="3">COREVEXA</text>
+  <text x="350" y="386" text-anchor="middle" fill="#C7D0DA" font-family="Poppins,Arial,sans-serif" font-size="14" letter-spacing=".5">Technology &amp; Innovation</text>
+  <g filter="url(#shadow)">
+    <rect x="28" y="265" width="194" height="70" rx="14" fill="#142941" stroke="#DCA526" stroke-opacity=".7"/>
+    <rect x="478" y="265" width="194" height="70" rx="14" fill="#142941" stroke="#DCA526" stroke-opacity=".7"/>
+    <rect x="250" y="468" width="200" height="70" rx="14" fill="#142941" stroke="#DCA526" stroke-opacity=".7"/>
+  </g>
+  <g stroke="#F3C95A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M54 292h22l-11 17-11-17zm4 9h14M59 320h12"/>
+    <path d="M505 293h24v19h-24zM511 293v-6h12v6M511 301h12"/>
+    <path d="M277 493h22v17h-22zM277 493l11 9 11-9M282 517h12"/>
+  </g>
+  <g fill="#F7D98A" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="700">
+    <text x="86" y="306">Business Enquiries</text>
+    <text x="537" y="306" font-size="12">Secure Communication</text>
+    <text x="310" y="510" font-size="13">Project Discussions</text>
+  </g>
+</svg>

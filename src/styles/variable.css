@@ -1,0 +1,83 @@
+:root {
+  /* Corevexa navy, warm neutral, and gold palette */
+
+  --primary-bg: #0D1B2A;
+  --secondary-bg: #f7eed9;
+  --footer-bg: #0b0b0b;
+  --card-bg: #142941;
+
+  --primary-yellow: #C88A04;
+  --primary-yellow-hover: #DCA526;
+  --accent-on-light: #79520A;
+  --footer-accent: #f9b10a;
+
+  --text-white: #F8FAFC;
+  --text-grey: #C7D0DA;
+  --text-dark: #17283A;
+  --white: var(--text-white);
+  --text-light: var(--text-grey);
+
+  --border-color: #34465B;
+  --light-border-color: #D8CDB8;
+  --footer-border-color: #907234;
+
+  /* Contact page palette */
+  --pure-white: #fff;
+  --contact-hero-deep: #061326;
+  --contact-hero-mid: #0a203a;
+  --contact-hero-light: #102d4b;
+  --contact-hero-glow: rgba(35, 91, 137, 0.35);
+  --contact-hero-copy: #c0ccda;
+  --contact-button-text: #101c2b;
+  --contact-visual-blue: #163b5e;
+  --contact-visual-deep: #0a1e34;
+  --contact-visual-glow: rgba(40, 107, 157, 0.3);
+  --contact-visual-muted: #a9bed1;
+  --contact-floating-text: #e7edf4;
+  --contact-gold-border-soft: rgba(215, 169, 75, 0.3);
+  --contact-gold-border: rgba(215, 169, 75, 0.35);
+  --contact-gold-border-strong: rgba(215, 169, 75, 0.55);
+  --contact-gold-border-hover: rgba(215, 169, 75, 0.8);
+  --contact-white-overlay: rgba(255, 255, 255, 0.025);
+  --contact-white-ring: rgba(255, 255, 255, 0.018);
+  --contact-white-ring-soft: rgba(255, 255, 255, 0.012);
+  --contact-floating-background: rgba(12, 35, 58, 0.95);
+  --contact-black-shadow: rgba(0, 0, 0, 0.2);
+  --contact-card-shadow: rgba(10, 32, 58, 0.07);
+  --contact-card-shadow-soft: rgba(10, 32, 58, 0.045);
+  --contact-info-icon-background: #fbf5e9;
+  --contact-info-link: #a77c2d;
+  --contact-privacy-border: #ead9b7;
+  --contact-privacy-background: #fffaf0;
+  --contact-privacy-icon: #b58a39;
+  --contact-input-border: #dce3eb;
+  --contact-placeholder: #a0aab6;
+  --contact-placeholder-muted: #8b98a6;
+  --contact-error-text: #9d3434;
+  --contact-error-border: #f0caca;
+  --contact-error-background: #fff4f4;
+  --contact-info-text: #315c83;
+  --contact-info-border: #c9dced;
+  --contact-info-background: #f1f7fc;
+  --contact-disclaimer: #8995a2;
+  --contact-cta-glow: rgba(45, 92, 135, 0.3);
+  --contact-cta-background: #081b31;
+  --contact-cta-copy: #bdc9d7;
+  --contact-gold-focus: rgba(215, 169, 75, 0.12);
+
+  /* Font settings */
+
+  --main-font: Poppins, sans-serif;
+
+
+  /* Website spacing */
+
+  --section-spacing: 80px;
+  --container-width: 1200px;
+
+
+  /* Border radius */
+
+  --small-radius: 6px;
+  --medium-radius: 12px;
+}

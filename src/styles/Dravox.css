@@ -1,0 +1,241 @@
+.dravox-page {
+    background: var(--primary-bg);
+    color: var(--text-white);
+    min-height: 100vh;
+}
+
+.dravox-page * {
+    box-sizing: border-box;
+}
+
+.dravox-container {
+    width: 82%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.dravox-hero {
+    padding: 120px 0;
+    background: var(--primary-bg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.dravox-label {
+    color: var(--primary-yellow);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.dravox-hero h1 {
+    font-size: clamp(42px, 6vw, 72px);
+    margin: 20px 0 10px;
+    letter-spacing: 3px;
+}
+
+.dravox-hero h2 {
+    font-size: 25px;
+    color: var(--primary-yellow);
+}
+
+.dravox-hero h3 {
+    font-size: 20px;
+    margin-top: 25px;
+}
+
+.dravox-hero p,
+.dravox-section p,
+.dravox-cta p {
+    color: var(--text-grey);
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.dravox-powered {
+    display: block;
+    margin-top: 25px;
+    color: var(--primary-yellow);
+    font-size: 13px;
+}
+
+.dravox-section {
+    padding: 85px 0;
+    background: var(--secondary-bg);
+    color: var(--text-dark);
+}
+
+.dravox-section h2,
+.dravox-cta h2 {
+    font-size: 34px;
+    margin: 15px 0;
+    color: var(--text-dark);
+}
+
+.dravox-section:not(.dravox-dark-section) .dravox-label {
+    color: var(--accent-on-light);
+}
+
+.dravox-section:not(.dravox-dark-section):not(.dravox-identity) p {
+    color: var(--text-dark);
+}
+
+.dravox-intro {
+    max-width: 800px;
+}
+
+.dravox-dark-section {
+    background: var(--primary-bg);
+    color: var(--text-white);
+}
+
+.dravox-dark-section h2 {
+    color: var(--text-white);
+}
+
+.dravox-dark-section p {
+    color: var(--text-grey);
+}
+
+.dravox-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.dravox-card {
+    padding: 30px;
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    background: var(--card-bg);
+    color: var(--primary-yellow);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dravox-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-yellow);
+}
+
+.dravox-card h3 {
+    color: var(--text-white);
+    margin: 18px 0 10px;
+}
+
+.dravox-card p {
+    font-size: 14px;
+}
+
+.dravox-card span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.dravox-point {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    background: var(--card-bg);
+    color: var(--primary-yellow);
+}
+
+.dravox-point p {
+    margin: 0;
+}
+
+.dravox-governance {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.dravox-governance>svg {
+    color: var(--accent-on-light);
+    flex-shrink: 0;
+}
+
+.dravox-identity {
+    background: transparent;
+    color: var(--text-white);
+    text-align: center;
+}
+
+.dravox-identity h2 {
+    color: var(--text-white);
+}
+
+.dravox-identity p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--text-grey);
+}
+
+.dravox-bottom-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.dravox-cta {
+    padding: 85px 0;
+    text-align: center;
+    background: transparent;
+}
+
+.dravox-cta h2 {
+    color: var(--text-white);
+}
+
+.dravox-cta p {
+    max-width: 650px;
+    margin: 15px auto 30px;
+}
+
+.dravox-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 5px;
+    background: var(--primary-yellow);
+    color: var(--primary-bg);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.dravox-button:hover {
+    background: var(--primary-yellow-hover);
+}
+
+@media (max-width: 700px) {
+    .dravox-container {
+        width: 90%;
+    }
+
+    .dravox-hero {
+        padding: 80px 0;
+    }
+
+    .dravox-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dravox-governance {
+        flex-direction: column;
+    }
+
+    .dravox-bottom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dravox-section h2,
+    .dravox-cta h2 {
+        font-size: 27px;
+    }
+}

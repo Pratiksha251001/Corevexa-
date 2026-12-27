@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" fill="none">
+  <defs>
+    <linearGradient id="vaptPanel" x1="110" y1="65" x2="590" y2="535" gradientUnits="userSpaceOnUse"><stop stop-color="#183753"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient>
+    <linearGradient id="vaptGold" x1="255" y1="160" x2="445" y2="450" gradientUnits="userSpaceOnUse"><stop stop-color="#F7D98A"/><stop offset="1" stop-color="#C88A04"/></linearGradient>
+    <filter id="vaptShadow" x="0" y="0" width="700" height="600" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#020914" flood-opacity=".4"/></filter>
+  </defs>
+  <circle cx="350" cy="300" r="245" fill="url(#vaptPanel)" stroke="#DCA526" stroke-opacity=".35" stroke-width="2"/>
+  <circle cx="350" cy="300" r="208" stroke="#DCA526" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="3 10"/>
+  <circle cx="350" cy="300" r="174" stroke="#F3C95A" stroke-opacity=".45" stroke-width="2"/>
+  <g filter="url(#vaptShadow)">
+    <path d="M350 150l116 44v87c0 88-47 137-116 169-69-32-116-81-116-169v-87l116-44z" fill="#C88A04" fill-opacity=".12" stroke="url(#vaptGold)" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M350 204l70 27v52c0 50-27 86-70 109-43-23-70-59-70-109v-52l70-27z" fill="#142941" stroke="#DCA526" stroke-opacity=".75" stroke-width="2"/>
+  </g>
+  <path d="m319 286 21 21 43-49" stroke="#F7D98A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="350" y="348" text-anchor="middle" fill="#fff" font-family="Poppins,Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="2">VAPT</text>
+  <g filter="url(#vaptShadow)" fill="#142941" stroke="#DCA526" stroke-opacity=".8" stroke-width="2">
+    <rect x="34" y="270" width="166" height="62" rx="14"/><rect x="500" y="270" width="166" height="62" rx="14"/>
+    <rect x="267" y="66" width="166" height="62" rx="14"/><rect x="267" y="472" width="166" height="62" rx="14"/>
+  </g>
+  <g stroke="#F3C95A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="301" r="11"/><path d="m68 309 8 8M60 295v12M54 301h12"/>
+    <circle cx="527" cy="301" r="11"/><path d="m522 301 4 4 7-9"/>
+    <path d="M293 88h19v19h-19zM298 83h19v19M299 96l3 3 6-7"/>
+    <path d="m295 499 9-9 9 9-9 9-9-9zM304 490v18M295 499h18"/>
+  </g>
+  <g fill="#F7D98A" font-family="Poppins,Arial,sans-serif" font-size="15" font-weight="700">
+    <text x="84" y="307">Identify</text><text x="550" y="307">Validate</text>
+    <text x="328" y="104">Assess</text><text x="328" y="510">Improve</text>
+  </g>
+</svg>

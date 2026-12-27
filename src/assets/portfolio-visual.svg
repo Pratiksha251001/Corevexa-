@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 600" fill="none">
+  <defs>
+    <linearGradient id="portfolioPanel" x1="100" y1="70" x2="600" y2="530" gradientUnits="userSpaceOnUse"><stop stop-color="#183753"/><stop offset="1" stop-color="#0D1B2A"/></linearGradient>
+    <linearGradient id="portfolioGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7D98A"/><stop offset="1" stop-color="#C88A04"/></linearGradient>
+    <filter id="portfolioShadow" x="20" y="20" width="660" height="560" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="14" stdDeviation="15" flood-color="#020914" flood-opacity=".4"/></filter>
+  </defs>
+  <g filter="url(#portfolioShadow)">
+    <rect x="68" y="62" width="564" height="476" rx="26" fill="url(#portfolioPanel)" stroke="#DCA526" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M94 63h512a26 26 0 0 1 26 26v45H68V89a26 26 0 0 1 26-26z" fill="#142941"/>
+  </g>
+  <text x="350" y="108" text-anchor="middle" fill="#F7D98A" font-family="Poppins,Arial,sans-serif" font-size="18" font-weight="800" letter-spacing="2">WHAT WE BUILD</text>
+  <g filter="url(#portfolioShadow)" fill="#142941" stroke="#DCA526" stroke-opacity=".8" stroke-width="2">
+    <rect x="104" y="165" width="148" height="300" rx="20"/><rect x="276" y="165" width="148" height="300" rx="20"/><rect x="448" y="165" width="148" height="300" rx="20"/>
+  </g>
+  <g fill="#C88A04" fill-opacity=".13" stroke="url(#portfolioGold)" stroke-width="2.5">
+    <circle cx="178" cy="250" r="47"/><circle cx="350" cy="250" r="47"/><circle cx="522" cy="250" r="47"/>
+  </g>
+  <g stroke="#F7D98A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m164 250 10-10 10 10-10 10-10-10zM174 240v20M164 250h20"/>
+    <path d="M350 224l23 9v17c0 17-9 29-23 36-14-7-23-19-23-36v-17l23-9zM340 250l7 7 14-16"/>
+    <rect x="503" y="231" width="38" height="38" rx="8"/><path d="M511 261v-10h8v10M523 261v-17h8v17M511 240h20"/>
+  </g>
+  <g fill="#F7D98A" font-family="Poppins,Arial,sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing=".8">
+    <text x="178" y="353">ENGINEERING</text><text x="350" y="353">SECURITY</text><text x="522" y="353">INNOVATION</text>
+  </g>
+  <g stroke="#DCA526" stroke-opacity=".38" stroke-width="2"><path d="M137 382h82M309 382h82M481 382h82"/></g>
+  <g fill="#C7D0DA" font-family="Poppins,Arial,sans-serif" font-size="13" text-anchor="middle">
+    <text x="178" y="410">Software &amp; Platforms</text><text x="350" y="410">Resilient Systems</text><text x="522" y="410">Practical Ideas</text>
+  </g>
+</svg>
